@@ -1,0 +1,9 @@
+{
+  "name": "app",
+  "private": true,
+  "dependencies": {
+    "git-pkg": "github:shahmir-oscilar/pnpm-git-optional-peer-repro#git-pkg",
+    "is-number": "7.0.0",
+    "ms": "^2.1.0"
+  }
+}
