@@ -1,0 +1,6 @@
+{
+  "name": "git-pkg",
+  "version": "1.0.0",
+  "peerDependencies": { "is-number": "^7.0.0" },
+  "peerDependenciesMeta": { "is-number": { "optional": true } }
+}
